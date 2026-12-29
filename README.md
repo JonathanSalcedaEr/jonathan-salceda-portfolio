@@ -3,7 +3,7 @@
 Senior Zoho Developer & Platform Solution Designer portfolio showcasing real-world enterprise solutions and architectural case studies.
 
 ## 🚀 Live Portfolio
-Visit: [Your GitHub Pages URL will be here]
+Visit: https://jonathansalcedaer.github.io/jonathan-salceda-portfolio/
 
 ## 💼 What's Inside
 - **About** - Professional background and expertise
@@ -25,10 +25,10 @@ Visit: [Your GitHub Pages URL will be here]
 
 ## 🎨 Design
 - Black background with gold accents (#FFD700)
-- Bold, modern typography
+- Archivo typeface, served from `fonts/`
 - Fully responsive design
 - Clean, professional aesthetic
 
 ---
 
-© 2024 Jonathan Salceda | Senior Zoho Developer & Platform Solution Designer
+© 2026 Jonathan Salceda | Senior Zoho Developer & Platform Solution Designer
