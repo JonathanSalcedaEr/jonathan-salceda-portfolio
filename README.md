@@ -24,8 +24,8 @@ Visit: https://jonathansalcedaer.github.io/jonathan-salceda-portfolio/
 2. **Enterprise CRM & Data Warehouse Integration** - Banking & Financial Services
 
 ## 🎨 Design
-- Black background with gold accents (#FFD700)
-- Archivo typeface, served from `fonts/`
+- Minimal white, ink and grey palette
+- Geist typeface, served from `fonts/`
 - Fully responsive design
 - Clean, professional aesthetic
 
